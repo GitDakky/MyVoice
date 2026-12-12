@@ -3,3 +3,9 @@
 /build/
 /models/*.bin
 .DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.p12
